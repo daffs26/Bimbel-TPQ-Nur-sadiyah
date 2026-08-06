@@ -36,7 +36,51 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="id" className={plusJakarta.variable}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "LocalBusiness",
+              "name": "Bimbel/TPQ Nur'sadiyah",
+              "image": "https://bimbel-tpq-nursadiyah.vercel.app/logo.png",
+              "@id": "https://bimbel-tpq-nursadiyah.vercel.app/#localbusiness",
+              "url": "https://bimbel-tpq-nursadiyah.vercel.app",
+              "telephone": "+6281295989582",
+              "priceRange": "$$",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Jl. Adhikarya II No.104 1, RT.1/RW.2, Kedoya Selatan, Kec. Kebon Jeruk",
+                "addressLocality": "Jakarta Barat",
+                "addressRegion": "DKI Jakarta",
+                "postalCode": "11520",
+                "addressCountry": "ID"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": -6.1753,
+                "longitude": 106.7658
+              },
+              "openingHoursSpecification": [
+                {
+                  "@type": "OpeningHoursSpecification",
+                  "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday"
+                  ],
+                  "opens": "08:00",
+                  "closes": "16:00"
+                }
+              ]
+            })
+          }}
+        />
+      </body>
     </html>
   );
 }
