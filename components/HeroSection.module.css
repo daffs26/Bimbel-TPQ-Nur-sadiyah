@@ -1,0 +1,287 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: radial-gradient(circle at 10% 20%, rgba(249, 199, 79, 0.05) 0%, rgba(250, 250, 248, 1) 50%);
+  padding-top: 5rem;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  display: grid;
+  grid-template-columns: 55% 45%;
+  align-items: center;
+  gap: 3rem;
+}
+
+.content {
+  animation: fadeUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.eyebrow {
+  display: inline-block;
+  background-color: rgba(26, 58, 92, 0.05);
+  color: #1A3A5C;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+.title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.1;
+  color: #1A3A5C;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.highlight {
+  color: #E8630A;
+  position: relative;
+}
+
+.highlight::after {
+  content: '';
+  position: absolute;
+  bottom: 0.2em;
+  left: 0;
+  width: 100%;
+  height: 0.3em;
+  background-color: rgba(249, 199, 79, 0.4);
+  z-index: -1;
+  transform: skewX(-15deg);
+}
+
+.description {
+  font-size: 1.125rem;
+  color: #5A6B7D;
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+  max-width: 90%;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.waButton {
+  background-color: #25D366;
+  color: #FFFFFF;
+  padding: 0.875rem 1.75rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+}
+
+.waButton:hover {
+  background-color: #20b858;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+  animation: pulse 1.5s infinite;
+}
+
+.outlineButton {
+  background-color: transparent;
+  color: #1A3A5C;
+  padding: 0.875rem 1.75rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  border: 2px solid #1A3A5C;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.outlineButton:hover {
+  background-color: #1A3A5C;
+  color: #FFFFFF;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(26, 58, 92, 0.15);
+}
+
+.visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  animation: fadeUp 1s cubic-bezier(0.4, 0, 0.2, 1) 0.2s forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 3/4;
+  border-radius: 12px;
+  background-color: #FFFFFF;
+  box-shadow: 0 20px 40px rgba(26, 58, 92, 0.1);
+  padding: 1rem;
+  transform: rotate(2deg);
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.imageContainer:hover {
+  transform: rotate(0deg) scale(1.02);
+}
+
+.imageContainer::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  border: 2px dashed #E8630A;
+  z-index: -1;
+  transition: all 0.4s ease;
+}
+
+.imageContainer:hover::before {
+  top: -10px;
+  right: -10px;
+}
+
+.imagePlaceholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #1A3A5C 0%, #2A4F78 100%);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 1.25rem;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Floating Dots */
+.dot {
+  position: absolute;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.dotOrange {
+  width: 40px;
+  height: 40px;
+  background-color: #E8630A;
+  top: -15px;
+  left: -20px;
+  animation: float 4s ease-in-out infinite;
+}
+
+.dotYellow {
+  width: 25px;
+  height: 25px;
+  background-color: #F9C74F;
+  bottom: 40px;
+  right: -30px;
+  animation: float 3s ease-in-out infinite reverse;
+}
+
+.dotNavy {
+  width: 15px;
+  height: 15px;
+  background-color: #1A3A5C;
+  bottom: -10px;
+  left: 20%;
+  animation: float 5s ease-in-out infinite 1s;
+}
+
+/* Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 4rem;
+  }
+  
+  .description {
+    margin: 0 auto 2.5rem;
+  }
+  
+  .buttonGroup {
+    justify-content: center;
+  }
+  
+  .visual {
+    order: -1;
+  }
+  
+  .imageContainer {
+    transform: rotate(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .buttonGroup {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .waButton, .outlineButton {
+    width: 100%;
+  }
+}
+
+.heroImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}

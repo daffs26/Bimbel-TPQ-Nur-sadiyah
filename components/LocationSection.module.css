@@ -1,0 +1,124 @@
+.section {
+  padding: 80px 24px;
+  background-color: #FAFAF8;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.label {
+  display: inline-block;
+  padding: 6px 16px;
+  background-color: rgba(232, 99, 10, 0.1);
+  color: #E8630A;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: #1A3A5C;
+  font-weight: 700;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 55% 40%;
+  gap: 5%;
+  align-items: start;
+}
+
+.mapContainer {
+  width: 100%;
+  height: 480px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(26, 58, 92, 0.08);
+}
+
+.infoContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background-color: #FFFFFF;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(26, 58, 92, 0.04);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 32px rgba(26, 58, 92, 0.08);
+}
+
+.icon {
+  font-size: 1.5rem;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(26, 58, 92, 0.05);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.cardContent h3 {
+  font-size: 1.125rem;
+  color: #1A3A5C;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.cardContent p {
+  color: #5A6B7D;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.waButton {
+  margin-top: 16px;
+  display: inline-block;
+  background-color: #25D366;
+  color: #FFFFFF;
+  font-weight: 600;
+  text-align: center;
+  padding: 16px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.3);
+}
+
+.waButton:hover {
+  background-color: #1EBE5A;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(37, 211, 102, 0.4);
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  
+  .mapContainer {
+    height: 350px;
+  }
+}

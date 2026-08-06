@@ -1,0 +1,110 @@
+.scheduleSection {
+  padding: 5rem 0;
+  background-color: var(--background, #FAFAF8);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.label {
+  display: inline-block;
+  color: var(--secondary, #E8630A);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  color: var(--primary, #1A3A5C);
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.card {
+  background-color: var(--cards, #FFFFFF);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(26, 58, 92, 0.08);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 32px rgba(26, 58, 92, 0.12);
+}
+
+.cardHeader {
+  background-color: var(--primary, #1A3A5C);
+  color: #fff;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.headerTitle {
+  color: #FFFFFF !important;
+  font-size: 1.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.cardBody {
+  padding: 1.5rem;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.row:last-child {
+  margin-bottom: 0;
+}
+
+.icon {
+  margin-right: 1rem;
+  color: var(--secondary, #E8630A);
+}
+
+.day {
+  color: var(--text, #1C1C1C);
+  font-weight: 600;
+}
+
+.timeBadge {
+  background-color: rgba(232, 99, 10, 0.1);
+  color: var(--secondary, #E8630A);
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.note {
+  text-align: center;
+  margin-top: 2rem;
+  color: var(--text-light, #5A6B7D);
+  font-style: italic;
+  font-size: 0.9rem;
+}
