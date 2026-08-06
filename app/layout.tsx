@@ -24,6 +24,9 @@ export const metadata: Metadata = {
     "les baca tulis hitung",
     "bimbel terpercaya Jakarta Barat",
   ],
+  verification: {
+    google: "yk8gedAGB76Tmb_6Wmrv1qzKdw4ckK86hRQCGbVVx7Q",
+  },
   openGraph: {
     title: "Bimbel/TPQ Nur'sadiyah — Bimbel & TPQ Terpercaya di Kedoya",
     description:
