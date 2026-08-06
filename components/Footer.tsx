@@ -34,7 +34,7 @@ export default function Footer() {
             </p>
             <p className={styles.contactText}>
               <span>Alamat:</span><br />
-              Jl. Adhikarya II No.91, RT.1/RW.2, Kedoya Sel., Kec. Kb. Jeruk, Kota Jakarta Barat, 11520
+              Jl. Adhikarya II No.104 1, RT.1/RW.2, Kedoya Sel., Kec. Kb. Jeruk, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11520
             </p>
           </div>
         </div>
