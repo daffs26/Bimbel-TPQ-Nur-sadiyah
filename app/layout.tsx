@@ -10,9 +10,9 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Bimbel/TPQ Nur'sadiyah — Bimbel & TPQ Terpercaya di Kedoya, Jakarta Barat",
+  title: "Bimbel & TPQ Nur'sadiyah Kedoya — Les Calistung & Ngaji",
   description:
-    "Bimbingan belajar dan TPQ untuk anak Pra-Sekolah hingga SD di Kedoya, Kebon Jeruk, Jakarta Barat. Pendekatan keibuan, suasana kekeluargaan, sejak 2018. Daftar sekarang!",
+    "Bimbel & TPQ di Kedoya, Jakarta Barat untuk anak Pra-Sekolah & SD. Bimbingan belajar & mengaji terpercaya dengan suasana kekeluargaan sejak 2018.",
   keywords: [
     "bimbel Kedoya",
     "les privat Jakarta Barat",
@@ -28,11 +28,18 @@ export const metadata: Metadata = {
     google: "yk8gedAGB76Tmb_6Wmrv1qzKdw4ckK86hRQCGbVVx7Q",
   },
   openGraph: {
-    title: "Bimbel/TPQ Nur'sadiyah — Bimbel & TPQ Terpercaya di Kedoya",
+    title: "Bimbel & TPQ Nur'sadiyah Kedoya",
     description:
-      "Pendampingan belajar penuh kasih sayang untuk anak Pra-Sekolah hingga SD. Dengan pendekatan keibuan yang memahami setiap anak. Sejak 2018.",
+      "Bimbingan belajar & mengaji Al-Quran terpercaya untuk anak Pra-Sekolah hingga SD di Kedoya, Kebon Jeruk. Suasana nyaman & kekeluargaan sejak 2018.",
     type: "website",
     locale: "id_ID",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Bimbel & TPQ Nur'sadiyah Kedoya",
+    description:
+      "Bimbingan belajar & mengaji Al-Quran terpercaya untuk anak Pra-Sekolah hingga SD di Kedoya, Kebon Jeruk. Suasana nyaman & kekeluargaan sejak 2018.",
+    images: ["https://bimbel-tpq-nursadiyah.vercel.app/logo.png"],
   },
 };
 
