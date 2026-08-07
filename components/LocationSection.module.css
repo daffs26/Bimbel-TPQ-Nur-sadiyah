@@ -122,3 +122,18 @@
     height: 350px;
   }
 }
+
+.mapLink {
+  display: inline-block;
+  margin-top: 8px;
+  color: #E8630A;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.mapLink:hover {
+  color: #FF8533;
+  text-decoration: underline;
+}

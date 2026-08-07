@@ -14,7 +14,7 @@ export default function LocationSection() {
         <div className={styles.grid}>
           <div className={styles.mapContainer}>
             <iframe
-              src="https://maps.google.com/maps?q=Jl.%20Adhikarya%20II%20No.104%20Kedoya%20Selatan%20Jakarta%20Barat&t=&z=17&ie=UTF8&iwloc=&output=embed"
+              src="https://maps.google.com/maps?q=Bimbel%2FTPQ%20Nur%27sadiyah%20Kedoya%20Jakarta%20Barat&t=&z=17&ie=UTF8&iwloc=&output=embed"
               width="100%"
               height="100%"
               style={{ border: 0 }}
@@ -33,6 +33,14 @@ export default function LocationSection() {
               <div className={styles.cardContent}>
                 <h3>Alamat</h3>
                 <p>Jl. Adhikarya II No.104 1, RT.1/RW.2,<br />Kedoya Sel., Kec. Kb. Jeruk,<br />Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11520</p>
+                <a 
+                  href="https://maps.app.goo.gl/ns7YHqpotc5b12Ta6" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className={styles.mapLink}
+                >
+                  Petunjuk Rute (Google Maps) ↗
+                </a>
               </div>
             </div>
 
