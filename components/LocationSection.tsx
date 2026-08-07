@@ -14,7 +14,7 @@ export default function LocationSection() {
         <div className={styles.grid}>
           <div className={styles.mapContainer}>
             <iframe
-              src="https://maps.google.com/maps?q=Bimbel%2FTPQ%20Nur%27sadiyah%20Kedoya%20Jakarta%20Barat&t=&z=17&ie=UTF8&iwloc=&output=embed"
+              src="https://maps.google.com/maps?q=-6.176501,106.7560522+(Bimbel%2FTPQ%20Nur%27sadiyah)&t=&z=17&ie=UTF8&iwloc=&output=embed"
               width="100%"
               height="100%"
               style={{ border: 0 }}
