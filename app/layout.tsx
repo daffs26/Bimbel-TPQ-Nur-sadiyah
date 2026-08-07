@@ -27,12 +27,18 @@ export const metadata: Metadata = {
   verification: {
     google: "yk8gedAGB76Tmb_6Wmrv1qzKdw4ckK86hRQCGbVVx7Q",
   },
+  icons: {
+    icon: "/logo.png",
+    shortcut: "/logo.png",
+    apple: "/logo.png",
+  },
   openGraph: {
     title: "Bimbel & TPQ Nur'sadiyah Kedoya",
     description:
       "Bimbingan belajar & mengaji Al-Quran terpercaya untuk anak Pra-Sekolah hingga SD di Kedoya, Kebon Jeruk. Suasana nyaman & kekeluargaan sejak 2018.",
     type: "website",
     locale: "id_ID",
+    siteName: "Bimbel/TPQ Nur'sadiyah",
   },
   twitter: {
     card: "summary_large_image",
@@ -87,6 +93,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   "closes": "16:00"
                 }
               ]
+            })
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              "name": "Bimbel/TPQ Nur'sadiyah",
+              "alternateName": ["Bimbel TPQ Nursadiyah", "Nursadiyah"],
+              "url": "https://bimbel-tpq-nursadiyah.vercel.app"
             })
           }}
         />
